@@ -1,0 +1,4 @@
+sheet,rows,columns,csv_path
+Sheet1,48,9,data/derived_tables/tables_sheet_1_Sheet1.csv
+Sheet2,17,13,data/derived_tables/tables_sheet_2_Sheet2.csv
+Sheet3,20,5,data/derived_tables/tables_sheet_3_Sheet3.csv
